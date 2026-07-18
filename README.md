@@ -14,16 +14,16 @@ The flowchart below visualizes the methodology and execution sequence implemente
 ```mermaid
 graph TD
     subgraph Data Acquisition
-        A[Subject Cohort EEG Recording] --> B[Multitask/Resting Signal Session]
+        A["Subject Cohort EEG Recording"] --> B["Multitask/Resting Signal Session"]
     end
     subgraph Signal Processing
-        B --> C[Welch Periodogram PSD Estimation]
-        C --> D[Multi-Band Spectral Extraction<br>Delta, Theta, Alpha, Beta, Gamma]
+        B --> C["Welch Periodogram PSD Estimation"]
+        C --> D["Multi-Band Spectral Extraction<br>Delta, Theta, Alpha, Beta, Gamma"]
     end
     subgraph Classification & Inference
-        D --> E[FDR-Corrected Feature Selection]
-        E --> F[Machine Learning Classifier<br>Random Forest / Ridge / Gradient Boosting]
-        F --> G[Cognitive / Diagnosis Outcome Report]
+        D --> E["FDR-Corrected Feature Selection"]
+        E --> F["Machine Learning Classifier<br>Random Forest / Ridge / Gradient Boosting"]
+        F --> G["Cognitive / Diagnosis Outcome Report"]
     end
 ```
 
@@ -62,7 +62,6 @@ The project directory consists of the following core structures:
   - `BT16_Cognitive_Load_Aware_AI_Tutor.md`
   - `data`
   - `paper.pdf` — Compiled research manuscript
-  - `REPORT.md` — Detailed preprint report
   - `README.md` — Project documentation and setup guide
 
 ---
