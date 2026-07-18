@@ -9,22 +9,23 @@ This repository implements the research pipeline for the **REPORT P10: Cognitive
 
 ## 📊 Pipeline Architecture
 
-The flowchart below visualizes the methodology and execution sequence implemented in this project:
+The flowchart below visualizes the code structure and processing sequence implemented in this project:
 
 ```mermaid
 graph TD
-    subgraph Data Acquisition
-        A["Subject Cohort EEG Recording"] --> B["Multitask/Resting Signal Session"]
+    subgraph "Phase 1: Environment & System Setup"
+        N0["Generate EEG Signals"]
     end
-    subgraph Signal Processing
-        B --> C["Welch Periodogram PSD Estimation"]
-        C --> D["Multi-Band Spectral Extraction<br>Delta, Theta, Alpha, Beta, Gamma"]
+    subgraph "Phase 2: Signal / Data Processing"
+        N1["Estimate Cognitive Load"]
     end
-    subgraph Classification & Inference
-        D --> E["FDR-Corrected Feature Selection"]
-        E --> F["Machine Learning Classifier<br>Random Forest / Ridge / Gradient Boosting"]
-        F --> G["Cognitive / Diagnosis Outcome Report"]
+    subgraph "Phase 3: Optimization & Evaluation"
+        N2["Adaptive Difficulty Step"]
+        N3["Compute Germane Load"]
     end
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
 ```
 
 ---
