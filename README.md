@@ -1,7 +1,7 @@
 # REPORT P10: Cognitive Load-Aware AI Tutor — EEG-Guided Adaptive Curriculum Control
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
-
+![Eeg](https://img.shields.io/badge/Domain-Eeg-blue) ![Learning](https://img.shields.io/badge/Domain-Learning-blue)
 
 This repository implements the research pipeline for the **REPORT P10: Cognitive Load-Aware AI Tutor — EEG-Guided Adaptive Curriculum Control** project, developed by the Runtime-Slayers research group.
 
