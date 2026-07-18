@@ -9,23 +9,34 @@ This repository implements the research pipeline for the **REPORT P10: Cognitive
 
 ## 📊 Pipeline Architecture
 
-The flowchart below visualizes the code structure and processing sequence implemented in this project:
+The flowchart below visualizes the methodology, code modules, and logical execution sequence of the project:
 
 ```mermaid
 graph TD
     subgraph "Phase 1: Environment & System Setup"
-        N0["Generate EEG Signals"]
+        N0["Ingest & Parse: Cognitive Load-Aware AI Tutor — EEG-Guided Adaptive Curriculum Control"]
+        N1["· Introduction"]
     end
-    subgraph "Phase 2: Signal / Data Processing"
-        N1["Estimate Cognitive Load"]
+    subgraph "Phase 2: Signal & Core Processing"
+        N2["· Methods"]
+        N3["Study Design"]
+        N4["Generate EEG Signals"]
     end
-    subgraph "Phase 3: Optimization & Evaluation"
-        N2["Adaptive Difficulty Step"]
-        N3["Compute Germane Load"]
+    subgraph "Phase 3: Validation & Performance Evaluation"
+        N5["Estimate Cognitive Load"]
+        N6["Adaptive Difficulty Step"]
+        N7["Compute Germane Load"]
     end
     N0 --> N1
     N1 --> N2
     N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6
+    N6 --> N7
+    N7 -->|"Optimize Parameters / Adaptive Loop"| N2
+    N1 -->|"Secondary Analysis Path"| N_branchA["Secondary Parallel Process"]
+    N_branchA --> N3
 ```
 
 ---
