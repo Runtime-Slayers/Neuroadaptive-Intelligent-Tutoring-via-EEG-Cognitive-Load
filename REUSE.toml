@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Neuroadaptive-Intelligent-Tutoring-via-EEG-Cognitive-Load"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Neuroadaptive-Intelligent-Tutoring-via-EEG-Cognitive-Load)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Neuroadaptive-Intelligent-Tutoring-via-EEG-Cognitive-Load"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "CC-BY-NC-ND-4.0"

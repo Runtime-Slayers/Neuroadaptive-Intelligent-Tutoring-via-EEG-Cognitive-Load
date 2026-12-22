@@ -1,0 +1,40 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "REPORT P10: Cognitive Load-Aware AI Tutor — EEG-Guided Adaptive Curriculum Control",
+  "description": "Neuroadaptive Intelligent Tutoring via Real-Time EEG Cognitive Load Estimation: A Reinforcement Learning Framework for Flow State Maintenance",
+  "codeRepository": "https://github.com/Runtime-Slayers/Neuroadaptive-Intelligent-Tutoring-via-EEG-Cognitive-Load",
+  "issueTracker": "https://github.com/Runtime-Slayers/Neuroadaptive-Intelligent-Tutoring-via-EEG-Cognitive-Load/issues",
+  "version": "1.0.0",
+  "dateModified": "2026-12-22",
+  "dateCreated": "2026-12-22",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-4010-050X",
+      "givenName": "Saran",
+      "familyName": "Boddu",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Amrita School of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Anti"
+    },
+    {
+      "@type": "Person",
+      "name": "Runtime Slayers Research"
+    },
+    {
+      "@type": "Person",
+      "name": "Bhavanam Rajendra Reddy"
+    }
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "programmingLanguage": "Python",
+  "keywords": [
+    "neuroadaptive-intelligent-tutoring-via-eeg-cognitive-load"
+  ]
+}
